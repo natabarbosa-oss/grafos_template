@@ -151,7 +151,28 @@ int sao_adjacentes_lista(GrafoLista *grafo, int u, int v)
 
     return 0;
 }
+    void exibir_lista(GrafoLista *grafo)
+{
+    if (grafo == NULL)
+    {
+        return;
+    }
 
+    for (int i = 0; i < grafo->n; i++)
+    {
+        printf("%d:", i);
+
+        No *atual = grafo->adj[i];
+
+        while (atual != NULL)
+        {
+            printf(" -> %d", atual->destino);
+            atual = atual->prox;
+        }
+
+        printf("\n");
+    }
+}
 void liberar_grafo_lista(GrafoLista *grafo)
 {
     if (grafo == NULL)

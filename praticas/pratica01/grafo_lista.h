@@ -19,6 +19,8 @@ void remover_aresta_lista(GrafoLista *grafo, int u, int v);
 
 int sao_adjacentes_lista(GrafoLista *grafo, int u, int v);
 
+void exibir_lista(GrafoLista *grafo);
+
 void liberar_grafo_lista(GrafoLista *grafo);
 
 #endif
